@@ -1,0 +1,32 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "【数智周报】 Anthropic敲响纳斯达克开市钟，创史上最大规模IPO纪录；美国限制远程获取AI算力，海外数据中心出租算力须许可；DeepSeek第二轮融资落地",
+      "url": "https://www.tmtpost.com/8213535.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "（11 月 16 日-21 日）英伟达史上首次单季营收突破1000亿美元，净利润同比翻倍；阿里巴巴：2027财年第二季度营收2715.2亿元，同比增长10%，AI相关产品收入超179亿元，连续13个季度实现三位数增长；腾讯：WorkBuddy近七天年化收入超5亿美元，三季度收入是第二季度的5倍以上；豆包工作日活突破800万，企业客户ARR突破20亿元...",
+      "publish_ts": 1795259978,
+      "publish_date": "2026-11-21",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 72,
+      "summary": "本期数智周报汇总多条AI与科技行业动态：Anthropic登陆纳斯达克创史上最大规模IPO纪录；美国出台新规限制远程获取AI算力，海外数据中心对外出租算力须获许可；DeepSeek完成第二轮融资。同时英伟达单季营收首破1000亿美元、净利润同比翻倍，阿里、腾讯、豆包等披露AI业务增长数据。",
+      "is_featured": true,
+      "companies": [
+        "Anthropic",
+        "DeepSeek",
+        "英伟达",
+        "阿里巴巴",
+        "腾讯",
+        "豆包"
+      ],
+      "takeaway": "AI算力监管趋严叠加头部模型公司密集融资上市，算力合规与资本化正成为行业竞争的新变量。",
+      "has_time": true
+    }
+  ]
+}
