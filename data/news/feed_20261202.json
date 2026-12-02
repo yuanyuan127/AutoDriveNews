@@ -1,0 +1,64 @@
+{
+  "source_counts": {
+    "钛媒体": 3
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "大模型研发要放缓？两派吵起来了",
+      "url": "https://www.tmtpost.com/8226096.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "两大巨头打的好算盘。",
+      "publish_ts": 1796205408,
+      "publish_date": "2026-12-02",
+      "fetched_from": "rss",
+      "category": "技术",
+      "importance": 65,
+      "summary": "文章讨论大模型研发是否应放缓的争论，两大巨头立场分歧明显，各自打着不同算盘。争论涉及 scaling law 是否见顶、投入产出比与下一代模型路线选择，反映行业在技术推进节奏上的分歧。",
+      "is_featured": false,
+      "companies": [],
+      "takeaway": "",
+      "has_time": true
+    },
+    {
+      "title": "2001年旧服务器白菜价甩卖，2026年旧显卡租金翻倍",
+      "url": "https://www.tmtpost.com/8224763.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "英伟达说旧卡租金翻倍，A股算力租赁集体涨停。可涨价的钱，到底进了谁的口袋？从甲骨文北京办公室里一个Sun的旧标志说起，聊聊2001年和2026年两轮算力周期的区别。",
+      "publish_ts": 1796206823,
+      "publish_date": "2026-12-02",
+      "fetched_from": "rss",
+      "category": "硬件",
+      "importance": 62,
+      "summary": "文章以2001年旧服务器贱卖与2026年旧显卡租金翻倍对比，讨论两轮算力周期的差异。英伟达称旧卡租金翻倍，带动A股算力租赁板块集体涨停，文章追问涨价收益流向何方，并反思算力资产周期与租赁商业模式。",
+      "is_featured": false,
+      "companies": [
+        "英伟达",
+        "甲骨文"
+      ],
+      "takeaway": "",
+      "has_time": true
+    },
+    {
+      "title": "黄仁勋的女婿Nico Caprez：一把锋利的瑞士军刀",
+      "url": "https://www.tmtpost.com/8226288.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "要让英伟达从一家芯片公司变成 AI 基础设施的规则制定者，就需要有人去做那些最脏、最险、最不能被放在台面上的事。这个人不能是「不可失去的人」，但又不能离家族太远。",
+      "publish_ts": 1796206440,
+      "publish_date": "2026-12-02",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 58,
+      "summary": "文章聚焦黄仁勋女婿Nico Caprez的角色，称英伟达要从芯片公司转型为AI基础设施规则制定者，需要有人处理最脏、最险、不便公开的事务。该人物既非不可替代，又与家族保持距离，折射英伟达组织与权力结构的人事安排。",
+      "is_featured": false,
+      "companies": [
+        "英伟达"
+      ],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
