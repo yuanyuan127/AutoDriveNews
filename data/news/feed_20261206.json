@@ -1,0 +1,29 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+      "url": "https://www.tmtpost.com/8230850.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+      "publish_ts": 1796558103,
+      "publish_date": "2026-12-06",
+      "fetched_from": "rss",
+      "category": "技术",
+      "importance": 62,
+      "summary": "MiniMax CEO闫俊杰首次公开M4模型背后的技术经验与工程优化思路，在国产大模型算力受限背景下，MiniMax与DeepSeek、Kimi等厂商采取差异化技术路线。文章聚焦大模型训练与推理的工程优化，属于通用AI大模型领域动态，与自动驾驶端到端、VLA等直接关联较弱。",
+      "is_featured": false,
+      "companies": [
+        "MiniMax",
+        "DeepSeek",
+        "Kimi"
+      ],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
