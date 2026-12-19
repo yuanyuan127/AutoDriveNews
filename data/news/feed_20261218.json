@@ -1,0 +1,25 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "视频大模型，一年跑进决赛圈",
+      "url": "https://www.tmtpost.com/8245860.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
+      "publish_ts": 1797593486,
+      "publish_date": "2026-12-18",
+      "fetched_from": "rss",
+      "category": "技术",
+      "importance": 72,
+      "summary": "钛媒体报道，最近两周内至少有六款AI视频相关模型上线，视频大模型赛道一年内迅速进入决赛圈，背后是诱人的市场空间。文章聚焦视频生成大模型的产品发布节奏与竞争格局，未涉及自动驾驶具体应用。",
+      "is_featured": false,
+      "companies": [],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
