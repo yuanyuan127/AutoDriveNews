@@ -1,0 +1,22 @@
+{
+  "selected_count": 1,
+  "items": [
+    {
+      "title": "具身公司的城墙会被大模型“冲垮”吗？",
+      "url": "https://www.tmtpost.com/8246190.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "具身智能提前开始“大逃杀”？",
+      "publish_ts": 1797672011,
+      "publish_date": "2026-12-19",
+      "fetched_from": "rss",
+      "category": "技术",
+      "importance": 72,
+      "summary": "钛媒体评论文章探讨具身智能行业竞争格局：随着大模型能力快速演进，通用基础模型可能削弱具身智能公司依靠专用算法与数据积累构筑的护城河，行业或提前进入淘汰赛，具备场景落地与数据闭环能力的企业更具生存优势。",
+      "is_featured": true,
+      "companies": [],
+      "takeaway": "大模型泛化能力提升将压缩具身智能专用算法壁垒，投资应聚焦拥有真实场景数据闭环与量产落地能力的公司。",
+      "has_time": true
+    }
+  ]
+}
