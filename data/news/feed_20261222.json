@@ -1,0 +1,28 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "雷军赶上AI大模型的末班车",
+      "url": "https://www.tmtpost.com/8248849.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "罗福莉的模型，雷军的家底。",
+      "publish_ts": 1797936019,
+      "publish_date": "2026-12-22",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 68,
+      "summary": "钛媒体报道小米在AI大模型领域的布局进展，聚焦罗福莉负责的模型研发与小米的算力、资金等资源投入，探讨雷军能否在AI大模型竞争中后来居上。文章以人物与家底为切入点，分析小米大模型战略的可行性与挑战。",
+      "is_featured": false,
+      "companies": [
+        "小米",
+        "钛媒体"
+      ],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
