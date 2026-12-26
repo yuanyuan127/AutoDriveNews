@@ -1,40 +1,26 @@
 {
-  "selected_count": 2,
+  "selected_count": 1,
   "items": [
     {
-      "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
-      "url": "https://www.tmtpost.com/8248224.html",
+      "title": "FSD正开向全球，谁来给中国的智驾定价？",
+      "url": "https://www.tmtpost.com/8253250.html",
       "source_name": "钛媒体",
       "source_key": "tmtpost",
-      "summary_raw": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
-      "publish_ts": 1797850181,
-      "publish_date": "2026-12-21",
+      "summary_raw": "卡住FSD在中国普及的，不只是价格。",
+      "publish_ts": 1798196830,
+      "publish_date": "2026-12-25",
       "fetched_from": "rss",
-      "category": "技术",
-      "importance": 72,
-      "summary": "智象提出Agentic World Model概念，强调世界模型不应止步于生成逼真画面，而需具备智能体式的交互与决策能力，以弥补数字世界与物理世界之间的能力落差，为自动驾驶等具身智能场景提供更贴近真实物理规律的世界建模思路。",
+      "category": "市场",
+      "importance": 78,
+      "summary": "钛媒体分析特斯拉FSD入华面临的定价与落地难题，指出卡住FSD在中国普及的不只是价格因素，还涉及数据合规、本地化适配、监管准入等多重障碍。文章探讨FSD入华后中国智驾市场的定价权归属，以及本土厂商（华为、小鹏、理想等）如何应对这一竞争变量。",
       "is_featured": true,
       "companies": [
-        "智象"
+        "特斯拉",
+        "华为",
+        "小鹏汽车",
+        "理想汽车"
       ],
-      "takeaway": "世界模型正从“画面生成”转向“可交互决策”，具备Agent能力的物理世界建模或成具身智能与自动驾驶仿真训练的新竞争焦点。",
-      "has_time": true
-    },
-    {
-      "title": "3130万亿Token之后，失衡的账本与换轨的底座",
-      "url": "https://www.tmtpost.com/8239087.html",
-      "source_name": "钛媒体",
-      "source_key": "tmtpost",
-      "summary_raw": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。",
-      "publish_ts": 1797850143,
-      "publish_date": "2026-12-21",
-      "fetched_from": "rss",
-      "category": "技术",
-      "importance": 68,
-      "summary": "文章指出在消耗3130万亿Token后，AI行业成本账本失衡，资本对单纯用户增长与叙事失去耐心，行业正从单一模型竞赛转向大厂全栈算力、不挑卡的极端工程化、世界模型及企业组织重写等方向，反映底层技术路线与商业逻辑的再定价。",
-      "is_featured": true,
-      "companies": [],
-      "takeaway": "算力成本压力下，行业从模型军备竞赛转向工程化与全栈算力效率，世界模型成为资本重新定价的关键赛道之一。",
+      "takeaway": "FSD入华的核心变量是合规与本地化而非价格，中国智驾定价权之争将重塑本土厂商的竞争格局与估值逻辑。",
       "has_time": true
     }
   ]

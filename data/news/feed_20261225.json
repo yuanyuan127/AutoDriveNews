@@ -1,0 +1,30 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "FSD正开向全球，谁来给中国的智驾定价？",
+      "url": "https://www.tmtpost.com/8253250.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "卡住FSD在中国普及的，不只是价格。",
+      "publish_ts": 1798196830,
+      "publish_date": "2026-12-25",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 78,
+      "summary": "钛媒体分析特斯拉FSD入华面临的定价与落地难题，指出卡住FSD在中国普及的不只是价格因素，还涉及数据合规、本地化适配、监管准入等多重障碍。文章探讨FSD入华后中国智驾市场的定价权归属，以及本土厂商（华为、小鹏、理想等）如何应对这一竞争变量。",
+      "is_featured": true,
+      "companies": [
+        "特斯拉",
+        "华为",
+        "小鹏汽车",
+        "理想汽车"
+      ],
+      "takeaway": "FSD入华的核心变量是合规与本地化而非价格，中国智驾定价权之争将重塑本土厂商的竞争格局与估值逻辑。",
+      "has_time": true
+    }
+  ]
+}
