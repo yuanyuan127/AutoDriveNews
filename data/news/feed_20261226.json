@@ -1,0 +1,29 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "火箭运力？撑不起商业航天的万亿资本故事",
+      "url": "https://www.tmtpost.com/8253391.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "OpenAI、英伟达押注太空算力，也不能掩盖蓝色起源的估值虚高",
+      "publish_ts": 1798290498,
+      "publish_date": "2026-12-26",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 42,
+      "summary": "钛媒体评论文章指出，尽管OpenAI、英伟达等押注太空算力概念，但蓝色起源等商业航天企业的估值缺乏火箭运力支撑，存在虚高风险，万亿资本叙事难以成立。",
+      "is_featured": false,
+      "companies": [
+        "OpenAI",
+        "英伟达",
+        "蓝色起源"
+      ],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
