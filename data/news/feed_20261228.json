@@ -1,0 +1,28 @@
+{
+  "source_counts": {
+    "钛媒体": 1
+  },
+  "brand_counts": {},
+  "items": [
+    {
+      "title": "孙正义到底在害怕什么？",
+      "url": "https://www.tmtpost.com/8254711.html",
+      "source_name": "钛媒体",
+      "source_key": "tmtpost",
+      "summary_raw": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？这一轮 AI 热潮，会不会只是重演 2000 年的互联网泡沫？",
+      "publish_ts": 1798458045,
+      "publish_date": "2026-12-28",
+      "fetched_from": "rss",
+      "category": "市场",
+      "importance": 62,
+      "summary": "文章讨论AI板块估值集体回调：英伟达股价近乎腰斩，软银市值自今夏以来跌去过半，市场质疑千亿级AI投入能否兑现回报，并追问本轮AI热潮是否重演2000年互联网泡沫。",
+      "is_featured": false,
+      "companies": [
+        "英伟达",
+        "软银"
+      ],
+      "takeaway": "",
+      "has_time": true
+    }
+  ]
+}
